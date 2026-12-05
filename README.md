@@ -1,8 +1,8 @@
 # The World in One Day — Saturday, 5 December 2026
 
 [![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
-[![Rank](https://make.fun/badge/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
-[![Reward](https://make.fun/badge/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+[![Rank](https://make.fun/badge/news-image-20261205/ardimakefun/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard)
+[![Reward](https://make.fun/badge/news-image-20261205/ardimakefun/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 Entry for the make.fun bounty [news-image-20261205](https://make.fun/bounty/news-image-20261205): sum up 5 December's world news in one image.
 
